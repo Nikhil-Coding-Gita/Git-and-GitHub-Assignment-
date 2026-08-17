@@ -1,0 +1,12 @@
+Name: DHRUV PATEL
+
+Today I learnt about multiple git commands, one of which is "git log" it shows us the detailed 
+'commit history' of our Git Repository, it also gives a unique id / no. to each commits.
+
+-->How git commit is different from git push?
+() Git commit takes a snapshot of your modification on your local system AND Git push posts that 
+    snapshot on your remote repository(on GitHub)
+
+() git commit doesn't upload anything on GitHub it just makes a checkpoint for local repository 
+   MEANWHILE git push uploads commited changes to the gitHub with message written while making a
+   commit.

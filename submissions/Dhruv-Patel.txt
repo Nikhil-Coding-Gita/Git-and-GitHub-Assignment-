@@ -1,0 +1,6 @@
+Name: Dhruv Ajaykumar Patel
+College: Swarrnim Startup and Innovation University
+Branch: B.Tech CSE (AI)
+Year: 1st Year
+Skills: HTML, Python, Figma
+GitHub: dhruvpatel09cg
